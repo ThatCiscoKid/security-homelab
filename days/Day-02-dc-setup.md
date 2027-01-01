@@ -7,7 +7,7 @@
 ## VM Configuration
 
 | **Setting** | **Value** |
-| ----------- | ----------------------- |
+|---|---|
 | Name | `SIGMA-WS01` |
 | OS | Windows 11 Pro (64-bit) |
 | RAM | 4 GB |
@@ -30,8 +30,6 @@
 & "C:\Program Files\Oracle\VirtualBox\VBoxManage.exe" modifynvram "SIGMA-WS01" enrollorclpk
 ```
 
-**svg**
-
 2. Added registry bypasses during OOBE:
 
 ```reg
@@ -39,8 +37,6 @@ HKLM\SYSTEM\Setup\LabConfig
     BypassTPMCheck = 1
     BypassSecureBootCheck = 1
 ```
-
-**svg**
 
 3. Installation completed; allowed Windows Update to run overnight.
 
